@@ -64,8 +64,9 @@ PHP 8.1, usually from Ondřej's PPA.
 **No, if** your server is:
 
 - **Ubuntu 20.04**: use [php-focal-backports](https://github.com/wmfairuz/php-focal-backports).
-- **Ubuntu 22.04 or 24.04**: use Ondřej's PPA (`ppa:ondrej/php`) directly. It
-  already has the fix.
+- **Ubuntu 22.04 or 24.04**: use Ondřej's own repository,
+  [packages.sury.org](https://packages.sury.org/php/README.txt), which already has
+  the fixes. His PPA (`ppa:ondrej/php`) is frozen and stopped at November's.
 - **arm64 / ARM**: only amd64 packages are built.
 - **Any PHP other than 8.1 on 18.04**: not built here yet. Ubuntu's own
   `php7.2` is left alone.
@@ -244,7 +245,8 @@ sudo apt update
 
 The installed packages stay as they are; they just stop receiving updates from
 here. After moving a server to Ubuntu 22.04 or 24.04, remove this repository
-and use Ondřej's PPA again.
+and use Ondřej's own repository,
+[packages.sury.org](https://packages.sury.org/php/README.txt).
 
 ## Troubleshooting
 

@@ -35,7 +35,7 @@ step "Checking this server"
 [ "$(id -u)" -eq 0 ] || die "Run as root: curl … | sudo bash"
 # shellcheck disable=SC1091
 . /etc/os-release
-[ "${VERSION_CODENAME:-}" = "bionic" ] || die "This is ${PRETTY_NAME:-unknown}, not Ubuntu 18.04. On 22.04/24.04 use ppa:ondrej/php instead."
+[ "${VERSION_CODENAME:-}" = "bionic" ] || die "This is ${PRETTY_NAME:-unknown}, not Ubuntu 18.04. On 22.04/24.04 use Ondrej's own repository instead (his PPA is frozen): https://packages.sury.org/php/README.txt"
 [ "$(dpkg --print-architecture)" = "amd64" ] || die "Only amd64 is supported (this is $(dpkg --print-architecture))."
 ok "$PRETTY_NAME, amd64"
 
